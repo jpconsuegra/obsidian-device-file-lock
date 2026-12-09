@@ -5,6 +5,6 @@
   "minAppVersion": "1.0.0",
   "description": "Locks specific files on this device with a lock icon and prevents opening them.",
   "author": "jpconsuegra",
-  "authorUrl": "https://github.com",
+  "authorUrl": "https://github.com/jpconsuegra",
   "isDesktopOnly": false
 }
