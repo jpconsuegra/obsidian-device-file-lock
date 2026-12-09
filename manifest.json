@@ -1,7 +1,7 @@
 {
   "id": "device-file-lock",
   "name": "Device File Lock",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minAppVersion": "1.8.7",
   "description": "Locks specific files on this device with a lock icon and prevents opening them.",
   "author": "jpconsuegra",

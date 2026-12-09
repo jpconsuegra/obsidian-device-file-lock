@@ -132,12 +132,18 @@ module.exports = class DeviceFileLockPlugin extends Plugin {
 
       const title = titleEl.textContent?.trim() || '';
       const folder = noteEl ? noteEl.textContent?.trim().replace(/\/+$/, '') : '';
+      const basePath = folder ? `${folder}/${title}` : title;
+      const flairEl = item.querySelector('.suggestion-aux > .suggestion-flair');
+      const extension =
+        flairEl && !flairEl.querySelector('svg')
+          ? flairEl.textContent?.trim() || 'md'
+          : 'md';
+      const candidatePath = basePath.toLowerCase().endsWith(`.${extension.toLowerCase()}`)
+        ? basePath
+        : `${basePath}.${extension}`;
+      const file = this.app.vault.getFileByPath(candidatePath);
 
-      const isLocked = [...this.lockedPaths].some((lockedPath) => {
-        const cleanPath = lockedPath.replace(/\.md$/, '');
-        const expectedDisplay = folder ? `${folder}/${title}` : title;
-        return cleanPath === expectedDisplay || lockedPath === expectedDisplay;
-      });
+      const isLocked = Boolean(file && this.lockedPaths.has(file.path));
 
       item.classList.toggle('is-device-locked-hidden', isLocked);
     });
