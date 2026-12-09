@@ -3,7 +3,7 @@
 **Device File Lock** is an Obsidian plugin that lets you lock specific files on a **per-device basis** without passwords. Locked files display a `🔒` icon in the File Explorer, are hidden from the Quick Switcher (`Ctrl/Cmd + O`), and are blocked from opening on that specific device.
 
 ## Why Use This?
-If you sync your vault across multiple devices (such as a PC, tablet, and phone), certain files—like complex **Excalidraw** canvases drawn with a stylus on a tablet—can break or re-render improperly if accidentally opened on a desktop screen. 
+If you sync your vault across multiple devices (such as a PC, tablet, and phone), certain files—like complex **Excalidraw** canvases drawn with a stylus on a tablet—can break or re-render improperly if accidentally opened on a desktop screen.
 
 Because lock states are stored locally on each device (`app.saveLocalStorage`), locking a file on your PC keeps it completely untouched on your tablet and phone.
 

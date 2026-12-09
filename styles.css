@@ -6,3 +6,7 @@
   content: " 🔒";
   font-size: 0.85em;
 }
+
+.prompt .suggestion-item.is-device-locked-hidden {
+  display: none;
+}
