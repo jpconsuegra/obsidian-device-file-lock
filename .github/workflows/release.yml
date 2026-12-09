@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Read version from manifest.json
         id: manifest
@@ -34,7 +34,7 @@ jobs:
 
       - name: Create GitHub Release and attach plugin files
         if: steps.check_tag.outputs.exists == 'false'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ steps.manifest.outputs.version }}
           name: ${{ steps.manifest.outputs.version }}
