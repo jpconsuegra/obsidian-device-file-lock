@@ -1,0 +1,8 @@
+.is-device-locked {
+  opacity: 0.65;
+}
+
+.is-device-locked .nav-file-title-content::after {
+  content: " 🔒";
+  font-size: 0.85em;
+}

@@ -1,0 +1,9 @@
+{
+  "id": "device-file-lock",
+  "name": "Device File Lock",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Locks specific files on this device with a lock icon and prevents opening them.",
+  "author": "Custom",
+  "isDesktopOnly": false
+}
